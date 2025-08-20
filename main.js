@@ -3,7 +3,10 @@ const stockFeeds = {
     'pltr': 'https://www.nasdaq.com/feed/rssoutbound?symbol=pltr',
     'aapl': 'https://www.nasdaq.com/feed/rssoutbound?symbol=aapl',
     'tsla': 'https://www.nasdaq.com/feed/rssoutbound?symbol=TSLA',
-    'nvda': 'https://www.nasdaq.com/feed/rssoutbound?symbol=NVDA'
+    'nvda': 'https://www.nasdaq.com/feed/rssoutbound?symbol=NVDA',
+    'nflx': 'https://www.nasdaq.com/feed/rssoutbound?symbol=NFLX',
+    'goog':  'https://www.nasdaq.com/feed/rssoutbound?symbol=GOOG',
+    'intc':  'https://www.nasdaq.com/feed/rssoutbound?symbol=INTC'
 };
 
 // Haberlerin yüklendiği div
